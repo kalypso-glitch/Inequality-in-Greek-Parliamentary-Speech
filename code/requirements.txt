@@ -8,3 +8,8 @@ argostranslate
 html
 scikit-learn
 stopwordsiso
+json
+hashlib
+base64
+unicodedata
+
